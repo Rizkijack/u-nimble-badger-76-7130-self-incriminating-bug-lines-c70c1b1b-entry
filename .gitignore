@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+output/
+.env
+*.keypair.json
+makefun-keypair.json
+credentials
